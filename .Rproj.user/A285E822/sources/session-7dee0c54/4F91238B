@@ -1,0 +1,26 @@
+{
+    "id": "4F91238B",
+    "path": "C:/R cours/etapes_creation_pg.R",
+    "project_path": null,
+    "type": "r_source",
+    "hash": "2202999996",
+    "contents": "",
+    "dirty": false,
+    "created": 1779530979223.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "58,0",
+        "scrollLine": "43"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779535407,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779535407251,
+    "read_only": false,
+    "read_only_alternatives": []
+}
